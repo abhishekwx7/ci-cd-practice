@@ -1,0 +1,28 @@
+project:
+  name: ci-cd-lab
+  version: "1.0"
+  active: true
+
+developer:
+  name: Abhishek
+  languages:
+    - Python
+    - Go
+    - TypeScript
+
+database:
+  host: localhost
+  port: 5432
+  name: taskflow
+
+pipeline:
+  - name: Install
+    run: pip install pytest
+
+  - name: Test
+    run: pytest
+
+  - name: Build
+    run: |
+      echo "Building application"
+      echo "Build successful"
